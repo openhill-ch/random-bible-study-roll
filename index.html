@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0a0d" />
+  <title>Random Bible Study Roll</title>
+  <link rel="stylesheet" href="dice.css" />
+</head>
+<body>
+  <main id="app">
+
+    <!-- ── HOME ── -->
+    <section id="view-home" class="view active">
+      <h1 class="app-title">Random Bible Study Roll</h1>
+      <p class="app-subtitle">Roll your way through Scripture.</p>
+
+      <button class="btn btn-primary btn-block" id="new-read-btn">+ Start a new Read</button>
+
+      <div class="section-label">Your Reads</div>
+      <div class="read-list" id="read-list"></div>
+    </section>
+
+    <!-- ── READ DETAIL ── -->
+    <section id="view-read" class="view"></section>
+
+    <!-- ── SETTINGS ── -->
+    <section id="view-settings" class="view"></section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal-backdrop" class="modal-backdrop">
+    <div class="modal" id="modal-content"></div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Engine + persistence + UI -->
+  <script src="bible-data.js"></script>
+  <script src="roll-engine.js"></script>
+  <script src="reads.js"></script>
+  <script src="dice-app.js"></script>
+</body>
+</html>
